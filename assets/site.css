@@ -25,7 +25,7 @@
     .affiliation-block { justify-self: end; width: max-content; max-width: 100%; }
     .institute-logo { display: block; width: min(320px, 100%); height: auto; margin: 0; flex-shrink: 0; }
     .section { display: grid; grid-template-columns: 27% 1fr; gap: 36px; padding: 48px 0 56px; border-top: 1px solid var(--rule); }
-    .label { margin: 5px 0 0; font-size: 16px; }
+    .label { margin: 5px 0 0; }
     .section-body { min-width: 0; }
     h2 { margin: 0 0 27px; font-size: clamp(37px, 4.4vw, 59px); line-height: 1.02; font-weight: 750; letter-spacing: -.055em; }
     .lead { margin: 0; font-size: clamp(17px, 1.65vw, 21px); line-height: 1.45; letter-spacing: -.025em; max-width: 790px; }
@@ -50,7 +50,7 @@
     .paper-authors { margin: 0 0 10px; font-size: 15px; line-height: 1.7; }
     .paper-meta { margin: 0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 13px; line-height: 1.8; }
     .more-papers { margin-top: 27px; }
-    .more-papers summary { cursor: pointer; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 16px; padding: 8px 0; }
+    .more-papers summary { cursor: pointer; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 14px; padding: 8px 0; }
     .more-papers summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
     .background-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 35px; border-top: 1px solid var(--rule); padding-top: 24px; }
     .background-notes h3 { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 12px; font-weight: 400; margin: 0 0 12px; }
