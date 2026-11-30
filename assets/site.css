@@ -1,0 +1,167 @@
+    :root { color-scheme: dark; --paper: #000; --ink: #f5f5f5; --rule: #333; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 32px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    ::selection { color: #000; background: #f5f5f5; }
+    a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
+    .page { width: min(1280px, calc(100% - 112px)); margin: 0 auto; }
+    .skip { position: absolute; top: -100px; left: 24px; padding: 12px; background: #000; }
+    .skip:focus { top: 16px; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--rule); font-size: 12px; line-height: 1.5; letter-spacing: .06em; }
+    .wordmark { font-weight: 700; text-transform: uppercase; }
+    nav { display: flex; gap: 27px; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero { padding: 40px 0 64px; }
+    .eyebrow, .label { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 11px; font-weight: 400; letter-spacing: .08em; line-height: 1.6; text-transform: uppercase; }
+    .eyebrow { margin: 0 0 29px; }
+    h1 { margin: 0 0 39px -4px; white-space: nowrap; font-size: clamp(30px, 5.7vw, 81px); line-height: .98; letter-spacing: -.07em; font-weight: 800; }
+    .hero-bottom { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+    .descriptor { margin: 0; max-width: none; white-space: nowrap; font-family: inherit; font-size: clamp(24px, 3.4vw, 48px); line-height: 1.12; letter-spacing: -.04em; font-weight: 800; }
+    .affiliation { margin: 0; justify-self: end; max-width: none; font-size: 13px; line-height: 1.7; }
+    .affiliation strong { font-weight: 600; }
+    .affiliation-block { justify-self: end; width: max-content; max-width: 100%; }
+    .institute-logo { display: block; width: min(320px, 100%); height: auto; margin: 0; flex-shrink: 0; }
+    .section { display: grid; grid-template-columns: 27% 1fr; gap: 36px; padding: 48px 0 56px; border-top: 1px solid var(--rule); }
+    .label { margin: 5px 0 0; }
+    .section-body { min-width: 0; }
+    h2 { margin: 0 0 27px; font-size: clamp(37px, 4.4vw, 59px); line-height: 1.02; font-weight: 750; letter-spacing: -.055em; }
+    .lead { margin: 0; font-size: clamp(17px, 1.65vw, 21px); line-height: 1.45; letter-spacing: -.025em; max-width: 790px; }
+    .interests { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; margin: 38px 0 0; padding: 0; list-style: none; }
+    .interests li { padding: 13px 0; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.5; }
+    .publication-note { max-width: 630px; margin: 0; font-size: 16px; line-height: 1.7; }
+    .publication-space { display: flex; justify-content: space-between; gap: 24px; margin-top: 29px; padding: 20px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 12px; line-height: 1.6; }
+    .prose { margin: 0; max-width: 710px; font-size: 18px; line-height: 1.75; letter-spacing: -.012em; }
+    .prose + .prose { margin-top: 18px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; margin-top: 34px; }
+    .small-heading { font-size: 11px; font-family: "SFMono-Regular", Consolas, monospace; text-transform: uppercase; letter-spacing: .07em; margin: 0 0 12px; }
+    address, .contact-copy { font-style: normal; margin: 0; font-size: 14px; line-height: 1.8; }
+    footer { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--rule); padding: 25px 0 32px; font-size: 11px; line-height: 1.6; }
+    footer a { text-decoration: none; }
+    .masthead, .affiliation, .interests, .publication-space, .small-heading, address, .contact-copy, footer {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+    .paper { padding: 25px 0; border-bottom: 1px solid var(--rule); }
+    .paper h3 { margin: 0 0 12px; font-size: 21px; line-height: 1.4; letter-spacing: -.025em; font-weight: 600; }
+    .paper h3 a { text-decoration: none; }
+    .paper h3 a:hover { text-decoration: underline; }
+    .paper-authors { margin: 0 0 10px; font-size: 15px; line-height: 1.7; }
+    .paper-meta { margin: 0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 13px; line-height: 1.8; }
+    .more-papers { margin-top: 27px; }
+    .more-papers summary { cursor: pointer; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 16px; padding: 8px 0; }
+    .more-papers summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+    .background-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 35px; border-top: 1px solid var(--rule); padding-top: 24px; }
+    .background-notes h3 { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 12px; font-weight: 400; margin: 0 0 12px; }
+    .background-notes p { font-size: 14px; line-height: 1.8; margin: 0; }
+    .profile-links { display: flex; gap: 24px 32px; flex-wrap: wrap; margin-top: 32px; padding: 0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 12px; }
+    .profile-links a { display: inline-flex; align-items: center; gap: 9px; }
+    .profile-links img { width: 16px; height: 16px; object-fit: contain; background: #f5f5f5; border-radius: 2px; flex-shrink: 0; }
+    .contact-copy a { overflow-wrap: anywhere; }
+    @media (max-width: 600px) { .background-notes { grid-template-columns: 1fr; } .paper h3 { font-size: 19px; } }
+    @media (min-width: 1500px) { .hero { padding-top: 48px; } }
+    @media (max-width: 800px) {
+      .page { width: calc(100% - 48px); }
+      .masthead { padding: 22px 0; gap: 20px; }
+      nav { gap: 16px; font-size: 11px; }
+      nav a:nth-child(3) { display: none; }
+      .hero { padding: 32px 0 43px; }
+      h1 { margin-left: -3px; font-size: clamp(24px, 5.7vw, 46px); }
+      .hero-bottom { gap: 28px; }
+      .affiliation { font-size: 11px; }
+      .section { grid-template-columns: 1fr; gap: 23px; padding: 30px 0 40px; }
+      h2 { margin-bottom: 23px; }
+      .label { margin: 0; }
+    }
+    @media (max-width: 480px) {
+      .page { width: calc(100% - 36px); }
+      .wordmark { font-size: 10px; }
+      nav { gap: 12px; font-size: 10px; }
+      .hero { padding-top: 28px; }
+      h1 { font-size: 5.7vw; margin-bottom: 28px; }
+      .eyebrow { font-size: 9px; margin-bottom: 24px; }
+      .hero-bottom { grid-template-columns: 1fr; }
+      .affiliation { justify-self: start; font-size: 12px; }
+      .affiliation-block { justify-self: start; }
+      .descriptor { font-size: clamp(20px, 5.8vw, 28px); }
+      .interests { grid-template-columns: 1fr; margin-top: 27px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 25px; }
+      .publication-space { flex-direction: column; gap: 7px; }
+      .prose { font-size: 17px; }
+    }
+    @media print { body { background: white; color: black; } nav, .skip, footer a { display: none; } .page { width: 100%; } .hero { padding: 35px 0; } h1 { font-size: 64px; } .section { break-inside: avoid; padding: 28px 0; } }
+
+    .header-controls { display: flex; align-items: center; gap: 30px; }
+    .language-switch { display: flex; gap: 8px; align-items: center; white-space: nowrap; font-size: 11px; }
+    .language-switch a { text-decoration: none; }
+    .language-switch [aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+    :lang(zh-CN) body { font-family: Inter, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    :lang(zh-CN) h2 { letter-spacing: -.025em; line-height: 1.25; }
+    :lang(zh-CN) .lead, :lang(zh-CN) .prose { line-height: 1.85; letter-spacing: 0; }
+    :lang(zh-CN) .paper h3 { letter-spacing: -.025em; line-height: 1.4; }
+    @media (max-width: 1000px) { .masthead { flex-wrap: wrap; } .header-controls { flex-wrap: wrap; gap: 20px; } }
+    @media (max-width: 480px) { .masthead { gap: 18px; } .header-controls { width: 100%; justify-content: space-between; gap: 12px; } }
+
+    @media (min-width: 481px) and (max-width: 800px) { .hero-bottom { grid-template-columns: 1fr; } .affiliation-block { justify-self: start; } }
+
+
+
+    .section-aside { min-width: 0; }
+    .section-photo { display: block; width: 100%; height: auto; margin-top: 28px; }
+    @media (max-width: 800px) { .section-photo { width: min(240px, 100%); margin-top: 20px; } }
+
+    .biography { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 32px; align-items: start; }
+    .portrait { display: block; width: 100%; height: auto; }
+    @media (max-width: 600px) { .biography { grid-template-columns: 1fr; gap: 26px; } .portrait { width: 190px; max-width: 100%; grid-row: 1; } }
+
+    .career-list { list-style: none; padding: 0; margin: 0; min-width: 0; }
+    .career-entry { padding: 10px 0; border: 0; }
+    .career-entry:first-child { padding-top: 0; border-top: 0; }
+    .career-entry h3 { margin: 0 0 4px; font-size: 20px; line-height: 1.35; letter-spacing: -.02em; font-weight: 600; }
+    .career-detail { display: flex; justify-content: flex-start; align-items: center; flex-wrap: nowrap; white-space: nowrap; gap: 10px; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 13px; line-height: 1.7; }
+    .career-detail a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+    .career-detail a:hover { text-decoration: underline; }
+    .career-detail img { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+    .career-years { white-space: nowrap; }
+
+    .degree-note { margin: 3px 0 0 24px; font-size: 11px; line-height: 1.6; }
+    @media (min-width: 801px) and (max-width: 1100px) { .biography { grid-template-columns: minmax(0, 1fr) 150px; gap: 24px; } }
+    @media (max-width: 380px) { .career-detail { font-size: 12px; gap: 8px; } }
+
+
+    .career-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; row-gap: 18px; }
+    .career-entry { padding: 0; min-width: 0; }
+    .career-entry:first-child { grid-column: 1 / -1; }
+    .biography { grid-template-columns: minmax(0, 1fr) 190px; gap: 28px; }
+    .career-detail { flex-wrap: wrap; white-space: normal; gap: 2px 10px; }
+    .career-detail a { white-space: nowrap; }
+    @media (max-width: 1100px) { .biography { grid-template-columns: 1fr; } .portrait { width: 190px; max-width: 100%; grid-row: auto; } }
+    @media (max-width: 600px) { .career-list { grid-template-columns: 1fr; row-gap: 18px; } }
+
+    .career-list { grid-template-columns: repeat(2, minmax(270px, 1fr)); }
+    .career-detail { flex-wrap: nowrap; white-space: nowrap; gap: 10px; }
+    .career-detail a, .career-years { flex-shrink: 0; }
+    @media (max-width: 1200px) { .biography { grid-template-columns: 1fr; } .portrait { width: 190px; max-width: 100%; grid-row: auto; } }
+    @media (max-width: 650px) { .career-list { grid-template-columns: 1fr; } }
+
+    .career-detail, .career-detail a { align-items: center; }
+    .career-detail a, .career-years { line-height: 1.7; }
+    .career-years { display: block; margin: 0; padding: 0; }
+
+    .heading-highlight { background: var(--ink); color: var(--paper); padding: .02em .12em .05em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .heading-highlight a { color: inherit; }
+    h1, h2 { line-height: 1.2; }
+    .paper h3, .career-entry h3 { line-height: 1.55; }
+
+    .contact-grid .small-heading { font-family: inherit; font-size: 20px; font-weight: 600; line-height: 1.55; letter-spacing: -.02em; text-transform: none; }
+
+    .career-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+    @media (max-width: 1400px) { .biography { grid-template-columns: 1fr; } .portrait { width: 190px; max-width: 100%; grid-row: auto; } }
+
+    .career-affiliations { margin: 4px 0 0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 13px; line-height: 1.7; }
+
+    .career-affiliations a { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+    .career-affiliations a:hover { text-decoration: underline; }
+    .career-affiliations img { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; background: transparent; image-rendering: pixelated; }
+
